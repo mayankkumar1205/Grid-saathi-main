@@ -1,0 +1,6 @@
+streamlit
+pandas<3
+altair
+pydeck
+pydantic>=2.7
+plotly>=5.18
